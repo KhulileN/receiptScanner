@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Flow — Smarter Receipt Intelligence</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar">
+        <div class="brand">
+          <span class="logo">EF</span>
+          <span class="brand-name">Expense Flow</span>
+        </div>
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#product">Product</a>
+          <a href="#workflow">Workflow</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="nav-actions">
+          <button class="ghost">Sign in</button>
+          <button class="primary">Get the demo</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">Receipt intelligence for modern finance teams</p>
+          <h1>Scan, sort, and close the books in minutes — not days.</h1>
+          <p class="hero-copy">
+            Expense Flow replaces manual receipt entry with AI-powered extraction, automated policy
+            checks, and real-time visibility. Build a faster close with fewer surprises.
+          </p>
+          <div class="hero-actions">
+            <button class="primary">Launch quick demo</button>
+            <button class="secondary">See sample report</button>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <h3>98%</h3>
+              <p>data accuracy on scan</p>
+            </div>
+            <div>
+              <h3>12 hrs</h3>
+              <p>average monthly time saved</p>
+            </div>
+            <div>
+              <h3>4.9★</h3>
+              <p>finance team rating</p>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="card dashboard">
+            <div class="card-header">
+              <div>
+                <p class="label">Live workspace</p>
+                <h2>Spend pulse</h2>
+              </div>
+              <span class="status">Synced</span>
+            </div>
+            <div class="chart">
+              <div class="bar" style="--h: 60%"></div>
+              <div class="bar" style="--h: 80%"></div>
+              <div class="bar" style="--h: 45%"></div>
+              <div class="bar" style="--h: 95%"></div>
+              <div class="bar" style="--h: 70%"></div>
+            </div>
+            <div class="trend">
+              <div>
+                <p class="label">This month</p>
+                <h3>$48,320</h3>
+              </div>
+              <div class="trend-pill positive">+12.4%</div>
+            </div>
+            <div class="receipt-preview">
+              <div class="receipt-thumb">
+                <span>Receipt</span>
+              </div>
+              <div>
+                <p class="label">Extracted</p>
+                <p class="strong">Delta Airlines · $842.15</p>
+                <p class="muted">Auto-approved · Travel</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="product" class="section">
+        <div class="section-header">
+          <h2>Everything you need to manage receipts with confidence.</h2>
+          <p>
+            Move from inbox chaos to a real-time expense command center. Expense Flow gives finance
+            teams a single place to review, audit, and export expenses.
+          </p>
+        </div>
+        <div class="features-grid">
+          <article>
+            <h3>Smart receipt capture</h3>
+            <p>
+              Snap, forward, or bulk upload. Our models auto-detect merchants, dates, and policy
+              flags in seconds.
+            </p>
+          </article>
+          <article>
+            <h3>Policy-aware routing</h3>
+            <p>
+              Route expenses to the right approver with built-in policy checks for spend caps,
+              categories, and missing tax data.
+            </p>
+          </article>
+          <article>
+            <h3>Instant categorization</h3>
+            <p>
+              Tag every line item automatically with custom GL codes, project tags, and travel
+              policies.
+            </p>
+          </article>
+          <article>
+            <h3>Close-ready exports</h3>
+            <p>
+              Export to QuickBooks, NetSuite, or CSV in one click. All approvals, notes, and
+              receipts stay attached.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="workflow" class="section workflow">
+        <div class="section-header">
+          <h2>A workflow that finance teams actually enjoy.</h2>
+          <p>Swap the manual chase for a guided flow that keeps everyone aligned.</p>
+        </div>
+        <div class="workflow-layout">
+          <div class="workflow-tabs">
+            <button class="tab active" data-tab="inbox">Inbox</button>
+            <button class="tab" data-tab="review">Review</button>
+            <button class="tab" data-tab="automation">Automation</button>
+          </div>
+          <div class="workflow-panel">
+            <div class="panel active" id="tab-inbox">
+              <h3>Unified receipt inbox</h3>
+              <p>
+                Track every incoming receipt from email, mobile, and card feeds. Keep duplicates
+                out and link receipts to the right employee automatically.
+              </p>
+              <div class="mini-list">
+                <div>
+                  <span class="dot green"></span>
+                  Starbucks · $12.40
+                </div>
+                <div>
+                  <span class="dot yellow"></span>
+                  Zoom · $149.00
+                </div>
+                <div>
+                  <span class="dot red"></span>
+                  Uber · $32.10
+                </div>
+              </div>
+            </div>
+            <div class="panel" id="tab-review">
+              <h3>Collaborative review queue</h3>
+              <p>
+                Approvers see context, policy warnings, and missing details in a single screen so
+                they can close the loop faster.
+              </p>
+              <div class="checklist">
+                <div>
+                  <span>Policy check</span>
+                  <strong>Passed</strong>
+                </div>
+                <div>
+                  <span>Tax code</span>
+                  <strong>Matched</strong>
+                </div>
+                <div>
+                  <span>Receipt quality</span>
+                  <strong>Optimized</strong>
+                </div>
+              </div>
+            </div>
+            <div class="panel" id="tab-automation">
+              <h3>Auto-approvals for low-risk spend</h3>
+              <p>
+                Give finance teams back their time by letting the system auto-approve compliant,
+                low-value receipts while still keeping a full audit trail.
+              </p>
+              <div class="automation-card">
+                <div>
+                  <p class="label">Rule</p>
+                  <p class="strong">Meals under $75 → auto-approve</p>
+                </div>
+                <button class="secondary">Edit rule</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section upload">
+        <div>
+          <h2>Drop in a receipt to see it work.</h2>
+          <p>
+            Upload a sample receipt and watch Expense Flow extract the merchant, date, and totals
+            instantly.
+          </p>
+          <button class="primary upload-trigger">Upload receipt</button>
+          <input type="file" id="receiptUpload" accept="image/*,application/pdf" hidden />
+          <p class="upload-result" id="uploadResult">No file uploaded yet.</p>
+        </div>
+        <div class="upload-card">
+          <div class="upload-preview">
+            <p class="label">Preview</p>
+            <div class="preview-placeholder">Receipt image</div>
+          </div>
+          <div class="upload-details">
+            <div>
+              <p class="label">Merchant</p>
+              <p class="strong">Pixel & Co.</p>
+            </div>
+            <div>
+              <p class="label">Total</p>
+              <p class="strong">$214.09</p>
+            </div>
+            <div>
+              <p class="label">Category</p>
+              <p class="strong">Marketing</p>
+            </div>
+            <div>
+              <p class="label">Status</p>
+              <p class="strong">Auto-approved</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="section pricing">
+        <div class="section-header">
+          <h2>Pricing that scales with your team.</h2>
+          <p>Start simple, then unlock automation and multi-entity reporting.</p>
+        </div>
+        <div class="pricing-grid">
+          <article>
+            <h3>Starter</h3>
+            <p class="price">$29<span>/user</span></p>
+            <ul>
+              <li>Unlimited receipt scans</li>
+              <li>3 approval workflows</li>
+              <li>CSV exports</li>
+            </ul>
+            <button class="secondary full">Choose Starter</button>
+          </article>
+          <article class="featured">
+            <div class="badge">Most popular</div>
+            <h3>Growth</h3>
+            <p class="price">$59<span>/user</span></p>
+            <ul>
+              <li>Policy automation</li>
+              <li>NetSuite + QuickBooks sync</li>
+              <li>Custom GL mapping</li>
+            </ul>
+            <button class="primary full">Choose Growth</button>
+          </article>
+          <article>
+            <h3>Enterprise</h3>
+            <p class="price">Let’s talk</p>
+            <ul>
+              <li>Multi-entity consolidations</li>
+              <li>Dedicated success team</li>
+              <li>Custom compliance rules</li>
+            </ul>
+            <button class="secondary full">Talk to sales</button>
+          </article>
+        </div>
+      </section>
+
+      <section id="faq" class="section faq">
+        <div class="section-header">
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq-grid">
+          <div>
+            <h4>Does Expense Flow replace our existing expense tool?</h4>
+            <p>
+              It can. Many teams use Expense Flow as a front-end capture layer that feeds their
+              accounting system, or replace legacy expense tools entirely.
+            </p>
+          </div>
+          <div>
+            <h4>How quickly can we get started?</h4>
+            <p>
+              Most teams onboard in under a week with instant CSV imports and guided policy setup.
+            </p>
+          </div>
+          <div>
+            <h4>Is our data secure?</h4>
+            <p>
+              Yes. All uploads are encrypted at rest and in transit, and every action has a full
+              audit trail.
+            </p>
+          </div>
+          <div>
+            <h4>Can we customize categories and GL codes?</h4>
+            <p>
+              Absolutely. Configure categories, departments, and approval paths without writing
+              code.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <h3>Expense Flow</h3>
+        <p>Smarter receipt intelligence for finance teams.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Product</h4>
+          <a href="#product">Features</a>
+          <a href="#workflow">Workflow</a>
+          <a href="#pricing">Pricing</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Careers</a>
+          <a href="#">Contact</a>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <a href="#faq">FAQ</a>
+          <a href="#">Security</a>
+          <a href="#">Privacy</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
